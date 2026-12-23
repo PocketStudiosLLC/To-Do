@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">To-Do</string>
+    <string name="widget_name">Today\'s to-dos</string>
+    <string name="widget_description">Today\'s and overdue to-dos, with checkboxes</string>
+</resources>

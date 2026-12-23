@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect width="1024" height="1024" fill="#1F1D3A"/>
+  <g transform="translate(-10,0)">
+    <path fill="none" stroke="#8B85FF" stroke-width="42" stroke-linecap="round" stroke-linejoin="round" d="M241,247h26a24,24 0 0 1 24,24v26a24,24 0 0 1 -24,24h-26a24,24 0 0 1 -24,-24v-26a24,24 0 0 1 24,-24z M241,399h26a24,24 0 0 1 24,24v26a24,24 0 0 1 -24,24h-26a24,24 0 0 1 -24,-24v-26a24,24 0 0 1 24,-24z M241,551h26a24,24 0 0 1 24,24v26a24,24 0 0 1 -24,24h-26a24,24 0 0 1 -24,-24v-26a24,24 0 0 1 24,-24z M241,703h26a24,24 0 0 1 24,24v26a24,24 0 0 1 -24,24h-26a24,24 0 0 1 -24,-24v-26a24,24 0 0 1 24,-24z"/>
+    <path fill="none" stroke="#8B85FF" stroke-width="150" stroke-linecap="round" stroke-linejoin="round" d="M420,525 L560,665 L830,355"/>
+    <path fill="none" stroke="#1F1D3A" stroke-width="66" stroke-linecap="round" stroke-linejoin="round" d="M420,525 L560,665 L830,355"/>
+  </g>
+</svg>

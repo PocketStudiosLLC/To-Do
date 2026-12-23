@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <rect width="108" height="108" fill="#1E88E5"/>
+  <!-- 4 square bullets -->
+  <path fill="#FFFFFF" d="M30,35h7v7h-7z M30,46h7v7h-7z M30,57h7v7h-7z M30,68h7v7h-7z"/>
+  <!-- checkmark -->
+  <path fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter" d="M49,55 L59,65 L77,44"/>
+</svg>

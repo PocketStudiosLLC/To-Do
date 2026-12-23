@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <rect width="108" height="108" fill="#1E88E5"/>
+  <!-- 4 round bullets with short list lines -->
+  <g fill="#FFFFFF">
+    <circle cx="32" cy="37" r="3.5"/><rect x="39" y="35" width="11" height="4" rx="2"/>
+    <circle cx="32" cy="48" r="3.5"/><rect x="39" y="46" width="11" height="4" rx="2"/>
+    <circle cx="32" cy="59" r="3.5"/><rect x="39" y="57" width="11" height="4" rx="2"/>
+    <circle cx="32" cy="70" r="3.5"/><rect x="39" y="68" width="11" height="4" rx="2"/>
+  </g>
+  <!-- checkmark -->
+  <path fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M57,55 L65,63 L79,46"/>
+</svg>

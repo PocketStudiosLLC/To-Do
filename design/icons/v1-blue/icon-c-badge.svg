@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <rect width="108" height="108" fill="#1E88E5"/>
+  <!-- 4 square bullets -->
+  <path fill="#FFFFFF" d="M29,37h6v6h-6z M29,47h6v6h-6z M29,57h6v6h-6z M29,67h6v6h-6z"/>
+  <!-- checkbox badge with knocked-out check -->
+  <rect x="44" y="37" width="36" height="36" rx="7" fill="#FFFFFF"/>
+  <path fill="none" stroke="#1E88E5" stroke-width="6" stroke-linecap="square" d="M52,55 L59,62 L72,47"/>
+</svg>

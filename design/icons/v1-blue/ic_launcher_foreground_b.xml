@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 4 round bullets + list lines -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="
+        M28.5,37a3.5,3.5 0,1 0,7 0a3.5,3.5 0,1 0,-7 0z M41,35h7a2,2 0,0 1,0 4h-7a2,2 0,0 1,0 -4z
+        M28.5,48a3.5,3.5 0,1 0,7 0a3.5,3.5 0,1 0,-7 0z M41,46h7a2,2 0,0 1,0 4h-7a2,2 0,0 1,0 -4z
+        M28.5,59a3.5,3.5 0,1 0,7 0a3.5,3.5 0,1 0,-7 0z M41,57h7a2,2 0,0 1,0 4h-7a2,2 0,0 1,0 -4z
+        M28.5,70a3.5,3.5 0,1 0,7 0a3.5,3.5 0,1 0,-7 0z M41,68h7a2,2 0,0 1,0 4h-7a2,2 0,0 1,0 -4z"/>
+    <!-- Checkmark -->
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="7" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:pathData="M57,55 L65,63 L79,46"/>
+</vector>

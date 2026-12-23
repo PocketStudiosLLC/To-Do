@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 4 square bullets -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M29,37h6v6h-6z M29,47h6v6h-6z M29,57h6v6h-6z M29,67h6v6h-6z"/>
+    <!-- Checkbox badge -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M51,37h22a7,7 0,0 1,7 7v22a7,7 0,0 1,-7 7h-22a7,7 0,0 1,-7 -7v-22a7,7 0,0 1,7 -7z"/>
+    <!-- Knocked-out check -->
+    <path android:strokeColor="#FF1E88E5" android:strokeWidth="6" android:strokeLineCap="square"
+        android:pathData="M52,55 L59,62 L72,47"/>
+</vector>
